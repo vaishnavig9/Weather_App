@@ -1,0 +1,97 @@
+* {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+}
+
+.mdiv {
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-image: url("https://img.freepik.com/free-vector/gorgeous-clouds-background-with-blue-sky-design_1017-25501.jpg");
+}
+
+.container {
+    height: auto;
+    width: 280px;
+    box-shadow: 0px 0px 20px rgba(35, 35, 30, 0.8);
+    border-radius: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
+    text-align: center;
+}
+
+.heading {
+    color: rgb(221, 237, 9);
+    font-family: Arial Black, sans-serif;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.component {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input[type="text"] {
+    height: 35px;
+    width: 180px;
+    padding-left: 10px;
+    outline: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.srch_btn {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.srch_btn:hover {
+    transform: scale(1.1);
+}
+
+#city {
+    color: orangered;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.measurement {
+    font-family: sans-serif;
+    font-weight: bolder;
+    font-size: 18px;
+    color: darkslategray;
+}
+
+.headings {
+    color: royalblue;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+    }
+    input[type="text"] {
+        width: 100%;
+    }
+}
